@@ -12,6 +12,7 @@ An example of a simple json file with two ores:
     "meta": -1,
     "overlay": "undergroundbiomes:blocks/overlays/minecraft/diamond",
     "oreDirectories": ["oreTest", "someOre"],
+    "alphaOverlay": false,
     "color": "#358b95"
   },
   {
@@ -19,6 +20,7 @@ An example of a simple json file with two ores:
     "meta": -1,
     "overlay": "undergroundbiomes:blocks/overlays/minecraft/iron",
     "oreDirectories": ["oreIron"],
+    "alphaOverlay": false,
     "lightValue": 0
   }
 ]
